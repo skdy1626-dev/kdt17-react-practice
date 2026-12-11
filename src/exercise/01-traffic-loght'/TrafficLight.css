@@ -65,6 +65,18 @@ body {
   font-weight: 700;
 }
 
+.message.stop {
+  color: #ff4848;
+}
+
+.message.warning {
+  color: #ffce36;
+}
+
+.message.go {
+  color: #36dc75;
+}
+
 .actions {
   display: flex;
   gap: 12px;
